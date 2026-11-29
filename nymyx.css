@@ -1053,7 +1053,7 @@ a, button { touch-action: manipulation; -webkit-tap-highlight-color: rgba(198, 1
     align-items: stretch;
     gap: 0;
     padding: .3rem var(--pad) 1.3rem;
-    background: rgba(10, 10, 9, .98);
+    background: var(--noir);
     -webkit-backdrop-filter: blur(14px);
     backdrop-filter: blur(14px);
     border-bottom: 1px solid var(--line-dark);
